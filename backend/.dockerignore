@@ -1,0 +1,13 @@
+# This file is read when building from the repo root.
+**/__pycache__
+**/*.pyc
+**/.pytest_cache
+**/.venv
+**/venv
+**/node_modules
+**/dist
+**/.vite
+**/*.db
+**/*.sqlite3
+backend/tests
+.git

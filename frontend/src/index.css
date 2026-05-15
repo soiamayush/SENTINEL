@@ -1,0 +1,73 @@
+:root {
+  color-scheme: dark;
+
+  --bg-0: #06080c;
+  --bg-1: #0b1019;
+  --surface: #11161f;
+  --surface-2: #1a2230;
+  --border: #1f2a3a;
+  --border-strong: #2c3a52;
+
+  --text: #e6ecf5;
+  --muted: #8a99b3;
+
+  /* Defence-grade accent palette */
+  --accent: #f59e3a;          /* tactical saffron-amber */
+  --accent-2: #7fb1c9;        /* steel-cyan, technical contrast */
+  --accent-glow: rgba(245, 158, 58, 0.25);
+
+  /* Bharat tricolor accents (used sparingly) */
+  --ind-saffron: #ff9933;
+  --ind-ivory: #f5f5f5;
+  --ind-green: #138808;
+
+  --steel: #5d7290;
+  --warn: #fbbf24;
+  --danger: #ef4444;
+  --good: #34d399;
+  --critical: #ff4d4f;
+
+  --font: "Inter", "Rajdhani", system-ui, sans-serif;
+  --display: "Rajdhani", "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  background:
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.014) 0 1px, transparent 1px 3px),
+    radial-gradient(1400px 900px at 90% -20%, rgba(245, 158, 58, 0.06), transparent 60%),
+    radial-gradient(1200px 800px at -10% 110%, rgba(127, 177, 201, 0.05), transparent 60%),
+    linear-gradient(180deg, var(--bg-0), #050709);
+  color: var(--text);
+  font-family: var(--font);
+  -webkit-font-smoothing: antialiased;
+  font-feature-settings: "ss01";
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+.mono {
+  font-family: var(--mono);
+}
+
+.muted {
+  color: var(--muted);
+}

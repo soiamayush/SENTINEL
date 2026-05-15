@@ -1,0 +1,21 @@
+services:
+  sentinel:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: sentinel
+    env_file:
+      - ./backend/.env
+    environment:
+      DATABASE_URL: sqlite+aiosqlite:////data/sentinel.db
+      STATIC_DIR: /app/static
+      # GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      # GEMINI_MODEL: gemini-2.5-flash
+    volumes:
+      - sentinel-data:/data
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+volumes:
+  sentinel-data:
